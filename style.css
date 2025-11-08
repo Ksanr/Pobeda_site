@@ -1,0 +1,150 @@
+/* Пользовательские стили для Системы управления пользователями */
+
+/* Стили для строк таблицы пользователей */
+.user-row {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.user-row:hover {
+    background-color: #f8f9fa;
+}
+
+/* Состояние загрузки */
+.loading {
+    opacity: 0.6;
+}
+
+/* Пользовательские стили для кнопок */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+/* Улучшения для карточек */
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+/* Улучшения для таблицы */
+.table th {
+    background-color: #f8f9fa;
+    border-top: none;
+    font-weight: 600;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Улучшения для форм */
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.invalid-feedback {
+    display: block;
+}
+
+/* Улучшения для модальных окон */
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+}
+
+/* Стили для индикатора загрузки */
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Анимации для сообщений */
+.alert {
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Адаптивные настройки для мобильных устройств */
+@media (max-width: 768px) {
+    .container {
+        margin-top: 1rem !important;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+
+    .btn {
+        font-size: 0.875rem;
+    }
+}
+
+/* Пользовательские анимации */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Эффекты при наведении */
+.btn {
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+/* Состояние загрузки */
+.loading-state {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+/* Состояние успеха */
+.success-state {
+    border-left: 4px solid #28a745;
+}
+
+/* Состояние ошибки */
+.error-state {
+    border-left: 4px solid #dc3545;
+}
